@@ -1,5 +1,7 @@
 # Pocket Local Cloud Bridge
 
+[![test](https://github.com/PocketHomeLab2026/pocket-local-cloud-bridge/actions/workflows/test.yml/badge.svg)](https://github.com/PocketHomeLab2026/pocket-local-cloud-bridge/actions/workflows/test.yml)
+
 A reference protocol for a safe division of work:
 
 1. a cloud coordinator creates a narrow, expiring, signed plan;
@@ -13,4 +15,3 @@ No transport, account session, API key, remote shell, or arbitrary URL handler i
 This design does not make metered cloud inference free. Local execution consumes local resources; any cloud planning or generation still follows that provider's authentication, billing, quotas, and terms.
 
 License: MIT.
-
