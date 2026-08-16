@@ -1,0 +1,16 @@
+{
+  "name": "pocket-local-cloud-bridge",
+  "version": "0.1.0",
+  "description": "Signed outbound-only cloud-plan and local-execution reference protocol",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
+
